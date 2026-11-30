@@ -11,7 +11,7 @@
   "dependencies": {
     "@ocarinow/nuxt-platform": "*",
     "@ocarinow/management-client": "*",
-    "nuxt": "4.6.4",
-    "vue": "3.5.45"
+    "nuxt": "4.7.0",
+    "vue": "3.5.46"
   }
 }
